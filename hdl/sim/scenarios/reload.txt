@@ -1,0 +1,5 @@
+# Back-to-back loads without KEY3
+load memory
+load clean
+load alu
+load alu

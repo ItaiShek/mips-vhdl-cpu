@@ -1,0 +1,29 @@
+# Assembler build
+build/
+out/
+.vs/
+*.user
+
+# GHDL
+hdl/sim/work/
+*.cf
+*.o
+*.ghw
+*.vcd
+
+# Quartus
+hdl/db/
+hdl/incremental_db/
+hdl/output_files/
+hdl/simulation/
+hdl/greybox_tmp/
+*.qws
+*.rpt
+*.summary
+*.smsg
+*.done
+*.sof
+*.pof
+*.jdi
+*.sld
+*.pin

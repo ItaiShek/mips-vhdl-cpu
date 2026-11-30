@@ -1,0 +1,15 @@
+# A new load must stop a program that never ends, and KEY3 must stop it too
+leds 00
+send runaway
+quiet 20000
+leds 11
+load clean
+leds 01
+send runaway
+wait 5000
+leds 11
+reset
+leds 00
+quiet 20000
+load clean
+leds 01

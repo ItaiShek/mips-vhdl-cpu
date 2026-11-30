@@ -1,0 +1,7 @@
+# KEY3 must resync the loader after a partial word
+bytes 12 34
+reset
+load alu
+bytes 56
+reset
+load branch
